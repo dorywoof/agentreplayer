@@ -238,4 +238,4 @@ npm run demo                 # render examples/demo.html
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
